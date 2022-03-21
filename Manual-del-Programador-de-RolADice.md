@@ -1,13 +1,13 @@
-    ## Introducción
+## Introducción
 
-    ### ÍNDICE
+### ÍNDICE
 
-    ### Objetivos.
+### Objetivos.
 
-    ### Requerimientos técnicos del sistema
+### Requerimientos técnicos del sistema
 
-    ### Diagrama DFD
+### Diagrama DFD
 
-    ### Diagrama Entidad Relación y normalización de la base de datos
+### Diagrama Entidad Relación y normalización de la base de datos
 
-    ### Descripción de las tablas de la base de datos
+### Descripción de las tablas de la base de datos
