@@ -1,16 +1,16 @@
-## MANUAL DE USUARIO DE ROL-A-DICE
+## Manual de usuario 
 
-### INTRODUCCIÓN
+### Introducción
 
-### INDICE
+### Indice 
 
-### CREACION,ELIMINACION y ELECCION DEL USUARIO
+### Creación,Eliminación y Elección del usuario
 
-### ELECCION DEL ROL
+### Elección del rol
 
-### CONSULTAR MANUALES 
+### Consultar manuales 
 
-### CREACION,ELIMINACION y USO DE LOS DADOS
+### Creación,Eliminación y uso de los dados
 
 
 
