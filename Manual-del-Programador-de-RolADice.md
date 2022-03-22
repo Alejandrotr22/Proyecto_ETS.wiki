@@ -1,6 +1,6 @@
 ## Introducción
 
-### ÍNDICE
+### Índice
 
 ### Objetivos.
 
