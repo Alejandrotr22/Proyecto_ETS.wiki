@@ -1,6 +1,6 @@
 # PRESENTACION DEL PROYECTO ROL-A-DICE
 
-## Presentación: Proyecto CFGM 1º DAM (Sistemas de aplicaciones Multiplataforma)
+## Proyecto CFGM 1º DAM (Sistemas de aplicaciones Multiplataforma)
 
 
 
