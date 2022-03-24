@@ -27,7 +27,7 @@ Maven - Manejador de dependencias
 
 Oliver Perez Padilla [Oliperezp](https://github.com/Oliperezp)
 
-Alejandro Toste https://github.com/Alejandrotr22
+Alejandro Toste [Alejandrotr22](https://github.com/Alejandrotr22)
 
 ---
 
