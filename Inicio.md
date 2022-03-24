@@ -17,9 +17,9 @@ Este repositorio incluye el proyecto RolADice, un aplicación donde el usuario p
 
 ### Construido con 🛠️
 
-Java - Lenguaje de programación
+[Java](https://www.java.com/es/) - Lenguaje de programación
 
-Maven - Manejador de dependencias
+[Maven](https://maven.apache.org/) - Manejador de dependencias
 
 ---
 
