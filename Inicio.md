@@ -25,7 +25,7 @@ Maven - Manejador de dependencias
 
 ### Autores
 
-Oliver Perez Padilla https://github.com/Oliperezp
+Oliver Perez Padilla [Oliperezp] (https://github.com/Oliperezp)
 
 Alejandro Toste https://github.com/Alejandrotr22
 
