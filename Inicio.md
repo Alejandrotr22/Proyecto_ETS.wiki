@@ -10,7 +10,7 @@
 
 ---
 
-### Introduccion 
+### Introduccion
 
 Este repositorio incluye el proyecto RolADice, un aplicación donde el usuario puede personalizar sus propios dados para después utilizarlos en el juego de  Rol en especifico que elijas. También puedes consultar los manuales del Rol que has elegido.
 
