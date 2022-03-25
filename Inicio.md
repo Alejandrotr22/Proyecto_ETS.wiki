@@ -2,7 +2,9 @@
 
 ## Proyecto CFGS 1º DAM (Sistemas de aplicaciones Multiplataforma)
 
-
+<div align="center">
+<img width="60%" src="https://github.com/Alejandrotr22/Proyecto_ETS/blob/main/Imagenes/Logos/RAD%20logo%20CB.png?raw=true">
+</div>
 
 ## Comenzando 🚀
 
@@ -35,5 +37,9 @@ Alejandro Toste [Alejandrotr22](https://github.com/Alejandrotr22)
 
 Puedes encontrar próximamente mucho más de cómo utilizar este proyecto en nuestra Wiki
 
+---
 
+<div align="center">
+<img width="20%" src="https://github.com/Alejandrotr22/Proyecto_ETS/blob/main/Imagenes/Logos/RAD%20logo%20CB%202.png?raw=true">
+</div>
 
