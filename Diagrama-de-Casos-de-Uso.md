@@ -79,7 +79,7 @@ RolADice es un joven proyecto diseñado por y para jugadores de rol, creado para
 |Requerimientos trazados||
 |Notas|Un set de dados es un conjunto de estos necesarios para un juego de rol.|
 
-#### 3.2.5 Crear Set de Dados
+#### 3.2.5 Eliminar Set de Dados
 
 | Caso de Uso Cu |        **Eliminar Set de Dados**           |
 |----------------|-------------------------------------|
