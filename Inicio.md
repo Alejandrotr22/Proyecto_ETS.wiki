@@ -1,6 +1,3 @@
-.post p {
-	text-align:justify;
-
 
 # PRESENTACION DEL PROYECTO ROL-A-DICE
 
