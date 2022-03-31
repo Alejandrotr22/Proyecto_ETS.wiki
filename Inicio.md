@@ -25,14 +25,6 @@ Este repositorio incluye el proyecto RolADice, un aplicación donde el usuario p
 
 ---
 
-### Autores
-
-Oliver Perez Padilla [Oliperezp](https://github.com/Oliperezp)
-
-Alejandro Toste [Alejandrotr22](https://github.com/Alejandrotr22)
-
----
-
 ### Wiki 📖
 
 Puedes encontrar próximamente mucho más de cómo utilizar este proyecto en nuestra Wiki
