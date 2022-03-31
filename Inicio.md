@@ -1,4 +1,4 @@
-
+<div aling="justify">
 
 
 # PRESENTACION DEL PROYECTO ROL-A-DICE
@@ -38,3 +38,4 @@ Puedes encontrar próximamente mucho más de cómo utilizar este proyecto en nue
 <img width="20%" src="https://github.com/Alejandrotr22/Proyecto_ETS/blob/main/Imagenes/Logos/RAD%20logo%20CB%202.png?raw=true">
 </div>
 
+</div>
