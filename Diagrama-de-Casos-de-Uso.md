@@ -93,7 +93,7 @@ RolADice es un joven proyecto diseñado por y para jugadores de rol, creado para
 |Notas|Un set de dados es un conjunto de estos necesarios para un juego de rol.|
 
 
-#### 3.2.6 Crear Set de Dados
+#### 3.2.6 Elegir Set de Dados
 
 | Caso de Uso Cu |        **Elegir Set de Dados**           |
 |----------------|-------------------------------------|
@@ -120,7 +120,7 @@ RolADice es un joven proyecto diseñado por y para jugadores de rol, creado para
 |Requerimientos trazados|Roles creados previamente.|
 |Notas||
 
-#### 3.2.8 Elegir rol
+#### 3.2.8 Lanzar Dado
 
 | Caso de Uso Cu |        **Lanzar dado**           |
 |----------------|-------------------------------------|
@@ -133,7 +133,7 @@ RolADice es un joven proyecto diseñado por y para jugadores de rol, creado para
 |Requerimientos trazados|Haber dados que lanzar.|
 |Notas|Los dados dan valores aleatorios puestos cuando se crean y no solo pueden dar números.|
 
-#### 3.2.9 Elegir rol
+#### 3.2.9 Crear Dado
 
 | Caso de Uso Cu |        **Crear dado**           |
 |----------------|-------------------------------------|
@@ -146,7 +146,7 @@ RolADice es un joven proyecto diseñado por y para jugadores de rol, creado para
 |Requerimientos trazados||
 |Notas||
 
-#### 3.2.10 Eliminar rol
+#### 3.2.10 Eliminar Dado
 
 | Caso de Uso Cu |        **Eliminar dado**           |
 |----------------|-------------------------------------|
@@ -159,7 +159,7 @@ RolADice es un joven proyecto diseñado por y para jugadores de rol, creado para
 |Requerimientos trazados|Haber roles creados previamente.|
 |Notas||
 
-#### 3.2.11 Eliminar rol
+#### 3.2.11 Consultar manual
 
 | Caso de Uso Cu |        **Consultar manual**           |
 |----------------|-------------------------------------|
