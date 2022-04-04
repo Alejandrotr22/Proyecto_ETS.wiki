@@ -20,7 +20,7 @@ RolADice is a young project for role players, was created to use or create virtu
 |Description|A role player wants to be able to roll virtual dices and consult manuals. |
 |Features|None|
 |Relations|No relations with other actor.|
-|References|Create dices set,Choose a Role,Manuals ckecks, roll dices, Create dices, remove Dices, Create Users, Remove Users|
+|References|Create dices sets,Choose a Role,Manuals checks, roll dices, Create dices, Remove Dices, Create Users, Remove Users|
 |Notes||
 |Authors|Alejandro Toste y Oliver Perez|
 |Date|09/03/22|
@@ -53,7 +53,7 @@ RolADice is a young project for role players, was created to use or create virtu
 |Traceable requirements||
 |Notes|A user have dices sets and roles that they have chosen.|
 
-#### 3.2.3 Eliminar usuario
+#### 3.2.3 Remove User
 
 | Caso de Uso Cu |        **Eliminar Usuario**           |
 |----------------|-------------------------------------|
