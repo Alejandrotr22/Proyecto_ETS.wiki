@@ -31,7 +31,7 @@ RolADice is a young project for role players, was created to use or create virtu
 
 | Use Case Cu |        **Choose User**           |
 |----------------|-------------------------------------|
-|Fuentes| |
+|Sources| |
 |Actor|Player|
 |Description|The player can create dices sets that stores a number of dices.|
 |Basic Flow|The choose player can create dices sets and next save his created dices.|
@@ -44,7 +44,7 @@ RolADice is a young project for role players, was created to use or create virtu
 
 | Use Case Cu |        **Create User**           |
 |----------------|-------------------------------------|
-|Souces| |
+|Sources| |
 |Actor|Player|
 |Description|The player choose a user|
 |Basic Flow|The player choose a user to access the roles and their dices sets. |
@@ -55,56 +55,56 @@ RolADice is a young project for role players, was created to use or create virtu
 
 #### 3.2.3 Remove User
 
-| Caso de Uso Cu |        **Eliminar Usuario**           |
+| Caso de Uso Cu |        **Remove User**           |
 |----------------|-------------------------------------|
-|Fuentes| |
-|Actor|Jugador|
-|Descripción|El jugador elimina un usuario.|
-|Flujo básico|El jugador elimina un usuario y toda su información contenida.|
-|Pre-condiciones|Ninguna.|
-|Post-condiciones|Ninguna.|
-|Requerimientos trazados|Usuarios existentes.|
-|Notas||
+|Sources| |
+|Actor|Player|
+|Description|The player remove a user|
+|Basic Flow|The player remove a user and all the information|
+|Pre-conditions|None|
+|Post-conditions|None|
+|Traceable requirements|Existing Users|
+|Notes||
 
-#### 3.2.4 Crear Set de Dados
+#### 3.2.4 Create Dice set
 
-| Caso de Uso Cu |        **Crear Set de Dados**           |
+| Use Cases Cu |        **Create Dices Sets**           |
 |----------------|-------------------------------------|
-|Fuentes| |
-|Actor|Jugador|
-|Descripción|El jugador crea un set de dados que almacenan una cierta cantidad de dados.|
-|Flujo básico|El jugador elegido, puede crear un set de dados propios con el fin de guardar sus dados creados.|
-|Pre-condiciones|Elegir usuario|
-|Post-condiciones|Ninguna.|
-|Requerimientos trazados||
-|Notas|Un set de dados es un conjunto de estos necesarios para un juego de rol.|
+|Sources| |
+|Actor|Player|
+|Description|The player creates a dice set that stores a certain numer of dices|
+|Basic Flow|The choose user can create his owns dices sets and save then|
+|Pre-conditions|Choose User|
+|Post-conditions|None|
+|Traceable requirements||
+|Notes|A dice set is needed for a role-playing game|
 
-#### 3.2.5 Eliminar Set de Dados
+#### 3.2.5 Remove Dice Set
 
-| Caso de Uso Cu |        **Eliminar Set de Dados**           |
+| Use Cases Cu |        **Remove Dices Sets**           |
 |----------------|-------------------------------------|
-|Fuentes| |
-|Actor|Jugador|
-|Descripción|El jugador elimina un set de dados eliminando así sus dados.|
-|Flujo básico|El jugador elegido, elimina un set de dados propios para borrar los dados creados.|
-|Pre-condiciones|Elegir usuario|
-|Post-condiciones|Ninguna.|
-|Requerimientos trazados||
-|Notas|Un set de dados es un conjunto de estos necesarios para un juego de rol.|
+|Sources| |
+|Actor|Player|
+|Description|The player remove a Dice set,removing all dices|
+|Basic Flow|The choose user can remove his owns dices sets|
+|Pre-condiciones|Choose User|
+|Post-condiciones|None|
+|Traceable requirements||
+|Notes|A dice set is needed for a role-playing game|
 
 
-#### 3.2.6 Elegir Set de Dados
+#### 3.2.6 Choose Dices Set
 
-| Caso de Uso Cu |        **Elegir Set de Dados**           |
+| Use Cases Cu |        **Choose Dices Sets**           |
 |----------------|-------------------------------------|
-|Fuentes| |
-|Actor|Jugador|
-|Descripción|El jugador elige un set de dados|
-|Flujo básico|El jugador elegido, para poder utilizar los dados creados.|
-|Pre-condiciones|Elegir usuario|
-|Post-condiciones|Ninguna.|
-|Requerimientos trazados||
-|Notas|Un set de dados es un conjunto de estos necesarios para un juego de rol.|
+|Sources| |
+|Actor|Player|
+|Description|The player choose a Dice set|
+|Basic Flow|The choose user can use his owns dices sets|
+|Pre-conditions|Choose User|
+|Post-conditions|None|
+|Traceable requirements||
+|Notes|A dice set is needed for a role-playing game|
 
 
 #### 3.2.7 Elegir rol
