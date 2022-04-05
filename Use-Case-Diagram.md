@@ -55,7 +55,7 @@ RolADice is a young project for role players, was created to use or create virtu
 
 #### 3.2.3 Remove User
 
-| Caso de Uso Cu |        **Remove User**           |
+| Use Case Cu |        **Remove User**           |
 |----------------|-------------------------------------|
 |Sources| |
 |Actor|Player|
@@ -68,7 +68,7 @@ RolADice is a young project for role players, was created to use or create virtu
 
 #### 3.2.4 Create Dice set
 
-| Use Cases Cu |        **Create Dices Sets**           |
+| Use Case Cu |        **Create Dices Sets**           |
 |----------------|-------------------------------------|
 |Sources| |
 |Actor|Player|
@@ -81,7 +81,7 @@ RolADice is a young project for role players, was created to use or create virtu
 
 #### 3.2.5 Remove Dice Set
 
-| Use Cases Cu |        **Remove Dices Sets**           |
+| Use Case Cu |        **Remove Dices Sets**           |
 |----------------|-------------------------------------|
 |Sources| |
 |Actor|Player|
@@ -95,7 +95,7 @@ RolADice is a young project for role players, was created to use or create virtu
 
 #### 3.2.6 Choose Dices Set
 
-| Use Cases Cu |        **Choose Dices Sets**           |
+| Use Case Cu |        **Choose Dices Sets**           |
 |----------------|-------------------------------------|
 |Sources| |
 |Actor|Player|
@@ -107,67 +107,67 @@ RolADice is a young project for role players, was created to use or create virtu
 |Notes|A dice set is needed for a role-playing game|
 
 
-#### 3.2.7 Elegir rol
+#### 3.2.7 Choose role
 
-| Caso de Uso Cu |        **Elegir Rol**           |
+| Use Case Cu |        **Choose role**           |
 |----------------|-------------------------------------|
-|Fuentes| |
-|Actor|Jugador|
-|Descripción|El jugador elige un rol.|
-|Flujo básico|El jugador elige un rol para acceder a sus sets de dados predeterminados o consultar la información o fichas.|
-|Pre-condiciones|Elegir usuario|
-|Post-condiciones|Ninguna.|
-|Requerimientos trazados|Roles creados previamente.|
-|Notas||
+|Sources| |
+|Actor|Player|
+|Description|The player choose a Role|
+|Basic Flow|The user  choose a role for access his own default dices sets or check the information and the tokens|
+|Pre-conditions|Choose User|
+|Post-conditions|None|
+|Traceable requirements|Pre-created roles|
+|Notes||
 
-#### 3.2.8 Lanzar Dado
+#### 3.2.8 Roll Dice
 
-| Caso de Uso Cu |        **Lanzar dado**           |
+| Use Case Cu |        **Roll Dice**           |
 |----------------|-------------------------------------|
-|Fuentes| |
-|Actor|Jugador|
-|Descripción|El jugador lanza un dado.|
-|Flujo básico|El jugador lanza un dado del set de dados elegido, dando un valor aleatorio.|
-|Pre-condiciones|Elegir set de dados o elegir rol.|
-|Post-condiciones|Ninguna.|
-|Requerimientos trazados|Haber dados que lanzar.|
-|Notas|Los dados dan valores aleatorios puestos cuando se crean y no solo pueden dar números.|
+|Sources| |
+|Actor|Player|
+|Description|The player roll a dice|
+|Basic Flow|The player rolls one die from the chosen dice set, giving a random value|
+|Pre-conditions|Choose Dice set or choose a role|
+|Post-conditions|None|
+|Traceable requirements|Have dice to roll|
+|Notes|Dice show random values ​​when are created and can't just give numbers|
 
-#### 3.2.9 Crear Dado
+#### 3.2.9 Create Dice
 
-| Caso de Uso Cu |        **Crear dado**           |
+| Use Case Cu |        **Create Dice**           |
 |----------------|-------------------------------------|
-|Fuentes| |
-|Actor|Jugador|
-|Descripción|El jugador crea un dado con ciertos parámetros.|
-|Flujo básico|El jugador crea un dado con el número de caras y el valor de esas caras para poder guardarlo en el set de dados.|
-|Pre-condiciones|Elegir set de dados o elegir rol.|
-|Post-condiciones|Ninguna.|
-|Requerimientos trazados||
-|Notas||
+|Sources| |
+|Actor|Player|
+|Description|The player create a dice with hundreds of parameters|
+|Basic Flow|The player creates a dice with the number of faces and the value of those faces in order to store it in the dice set|
+|Pre-conditions|Choose Dice set or choose a role|
+|Post-conditions|None|
+|Traceable requirements||
+|Notes||
 
-#### 3.2.10 Eliminar Dado
+#### 3.2.10 Remove Dice
 
-| Caso de Uso Cu |        **Eliminar dado**           |
+| Use Case Cu |        **Remove Dice**           |
 |----------------|-------------------------------------|
-|Fuentes| |
-|Actor|Jugador|
-|Descripción|El jugador elimina un dado de un set de dados.|
-|Flujo básico|El jugador elimina un dado del set de dados elegido.|
-|Pre-condiciones|Elegir set de dados o elegir rol.|
-|Post-condiciones|Ninguna.|
-|Requerimientos trazados|Haber roles creados previamente.|
-|Notas||
+|Sources| |
+|Actor|Player|
+|Description|The player remove a dice of a dice set|
+|Basic Flow|The player remove a dice of the choosed set|
+|Pre-conditions|Choose Dice set or choose a role|
+|Post-conditions|None|
+|Traceable requirements|Pre-create a role|
+|Notes||
 
-#### 3.2.11 Consultar manual
+#### 3.2.11 Consult Manual
 
-| Caso de Uso Cu |        **Consultar manual**           |
+| Use Case Cu |        **Consult Manual**           |
 |----------------|-------------------------------------|
-|Fuentes| |
-|Actor|Jugador|
-|Descripción|El jugador consulta los manuales o fichas importantes del rol seleccionado.|
-|Flujo básico|El jugador  tras elegir el rol que desea jugar consulta los manuales o fichas importantes del rol.|
-|Pre-condiciones|Elegir set de dados o elegir rol.|
-|Post-condiciones|Ninguna.|
-|Requerimientos trazados|Haber roles creados previamente.|
-|Notas||
+|Sources| |
+|Actor|Player|
+|Description|The player consults the important manuals or files of the selected role|
+|Basic Flow|The player, after choosing the role, consults the important manuals or files of the role|
+|Pre-conditions|Choose Dice set or choose a role|
+|Post-conditions|None|
+|Traceable requirements|Pre-create a role|
+|Notes||
