@@ -1,6 +1,6 @@
-# Project RolADice
+# Proyecto RolADice
 
-### Authors
+### Autores
 
 Oliver Perez Padilla [Oliperezp](https://github.com/Oliperezp)
 
