@@ -4,7 +4,7 @@
 
 ### Index
 
-### Objetives
+### Objectives
 
 ### Technical system requirements
 
