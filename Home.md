@@ -1,1 +1,1 @@
-Welcome to the Proyecto_ETS wiki!
+Home de la wiki en español
