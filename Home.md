@@ -1,5 +1,5 @@
-### Home de la wiki en español 🇪🇸
+### Home de la wiki 🇪🇸
 
 ---
 
-### Wiki home in english 
+### Wiki home  
